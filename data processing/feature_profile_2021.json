@@ -1,0 +1,640 @@
+[
+  {
+    "name": "DATE_DOK",
+    "dtype": "String",
+    "null_pct": 0.0,
+    "unique": 1,
+    "top_values": {
+      "DATE_DOK": [
+        "2021-05-05 00:00:00"
+      ],
+      "count": [
+        227283
+      ]
+    }
+  },
+  {
+    "name": "IDTRANCHE",
+    "dtype": "String",
+    "null_pct": 0.0,
+    "unique": 227217,
+    "top_values": {
+      "IDTRANCHE": [
+        "3016BCD20D44A2090E466C645ABDB1BA1C40DD6E",
+        "CB31FDA002B2EF527B91113FCF7C9E4E93E63193",
+        "4890359B07049FDF8446E5ACA24BC4B31CD6A9BD",
+        "FB42BB70D56143EA172D27BC78FB6154FEC73897",
+        "26D53FB671C7BFCF5505A51B4DD32C37CABC63EA"
+      ],
+      "count": [
+        4,
+        4,
+        3,
+        3,
+        3
+      ]
+    }
+  },
+  {
+    "name": "IDCONTRACT",
+    "dtype": "String",
+    "null_pct": 0.0,
+    "unique": 183290,
+    "top_values": {
+      "IDCONTRACT": [
+        "F0CFC7FEC9760F7C1E5482D775171B747825E290",
+        "DA7F29A38F2FFA2C8A5E8F681BBEAE8012E8A81B",
+        "22201DA8FA8A6752730CE4A05073D50721C30110",
+        "E15105181AB73E4ADBA3FD8223A2B09F26CF04F8",
+        "A1C60868C3C3B41A1CDB75E7E09D562B7368E481"
+      ],
+      "count": [
+        775,
+        394,
+        354,
+        350,
+        88
+      ]
+    }
+  },
+  {
+    "name": "IDCURRENCY",
+    "dtype": "String",
+    "null_pct": 0.0,
+    "unique": 3,
+    "top_values": {
+      "IDCURRENCY": [
+        "810",
+        "840",
+        "978"
+      ],
+      "count": [
+        197014,
+        20900,
+        9369
+      ]
+    }
+  },
+  {
+    "name": "AMOUNTR",
+    "dtype": "Float64",
+    "null_pct": 0.0,
+    "unique": 106530,
+    "min": [
+      0.009696969788797034
+    ],
+    "max": [
+      3472349585.08
+    ],
+    "mean": [
+      725840.8272516641
+    ],
+    "std": [
+      8769758.235317953
+    ]
+  },
+  {
+    "name": "AMOUNTV",
+    "dtype": "Float64",
+    "null_pct": 0.0,
+    "unique": 104145,
+    "min": [
+      0.009696969788797034
+    ],
+    "max": [
+      456321251.11
+    ],
+    "mean": [
+      499190.6241553922
+    ],
+    "std": [
+      3275234.470814423
+    ]
+  },
+  {
+    "name": "PRC",
+    "dtype": "Float64",
+    "null_pct": 0.0,
+    "unique": 129,
+    "min": [
+      0.0
+    ],
+    "max": [
+      8.6
+    ],
+    "mean": [
+      3.657612579911388
+    ],
+    "std": [
+      1.5635421635480529
+    ]
+  },
+  {
+    "name": "TERM",
+    "dtype": "Int64",
+    "null_pct": 0.0,
+    "unique": 1756,
+    "min": [
+      0
+    ],
+    "max": [
+      4749
+    ],
+    "mean": [
+      430.16896556275657
+    ],
+    "std": [
+      388.8680924746845
+    ]
+  },
+  {
+    "name": "CONTRACT_BEGIN_DATE",
+    "dtype": "String",
+    "null_pct": 0.0,
+    "unique": 4004,
+    "top_values": {
+      "CONTRACT_BEGIN_DATE": [
+        "2020-12-28 00:00:00",
+        "2020-12-21 00:00:00",
+        "2021-01-11 00:00:00",
+        "2020-12-30 00:00:00",
+        "2021-02-01 00:00:00"
+      ],
+      "count": [
+        1178,
+        968,
+        949,
+        942,
+        932
+      ]
+    }
+  },
+  {
+    "name": "CONTRACT_VALUE_DATE",
+    "dtype": "String",
+    "null_pct": 0.0,
+    "unique": 1242,
+    "top_values": {
+      "CONTRACT_VALUE_DATE": [
+        "2021-01-11 00:00:00",
+        "2020-12-28 00:00:00",
+        "2020-12-21 00:00:00",
+        "2020-12-30 00:00:00",
+        "2021-01-05 00:00:00"
+      ],
+      "count": [
+        1929,
+        1559,
+        1468,
+        1379,
+        1368
+      ]
+    }
+  },
+  {
+    "name": "DATEPLCH",
+    "dtype": "String",
+    "null_pct": 0.6373683909487291,
+    "unique": 857,
+    "top_values": {
+      "DATEPLCH": [
+        null,
+        "2021-01-05 00:00:00",
+        "2021-01-11 00:00:00",
+        "2021-01-08 00:00:00",
+        "2021-01-31 00:00:00"
+      ],
+      "count": [
+        144863,
+        993,
+        959,
+        769,
+        652
+      ]
+    }
+  },
+  {
+    "name": "BEGIN_DATE",
+    "dtype": "String",
+    "null_pct": 0.0,
+    "unique": 4004,
+    "top_values": {
+      "BEGIN_DATE": [
+        "2020-12-28 00:00:00",
+        "2020-12-30 00:00:00",
+        "2020-12-29 00:00:00",
+        "2021-01-11 00:00:00",
+        "2021-01-18 00:00:00"
+      ],
+      "count": [
+        1264,
+        1051,
+        1034,
+        989,
+        967
+      ]
+    }
+  },
+  {
+    "name": "VALUE_DATE",
+    "dtype": "String",
+    "null_pct": 0.0,
+    "unique": 1243,
+    "top_values": {
+      "VALUE_DATE": [
+        "2021-01-11 00:00:00",
+        "2020-12-28 00:00:00",
+        "2020-12-30 00:00:00",
+        "2020-12-29 00:00:00",
+        "2020-12-21 00:00:00"
+      ],
+      "count": [
+        1925,
+        1626,
+        1468,
+        1446,
+        1435
+      ]
+    }
+  },
+  {
+    "name": "DATEEND",
+    "dtype": "String",
+    "null_pct": 0.0,
+    "unique": 1755,
+    "top_values": {
+      "DATEEND": [
+        "2021-05-31 00:00:00",
+        "2021-07-05 00:00:00",
+        "2021-06-03 00:00:00",
+        "2021-05-17 00:00:00",
+        "2022-01-13 00:00:00"
+      ],
+      "count": [
+        1522,
+        1429,
+        1319,
+        1310,
+        1301
+      ]
+    }
+  },
+  {
+    "name": "SIZEGROUP",
+    "dtype": "Int64",
+    "null_pct": 0.0,
+    "unique": 2,
+    "min": [
+      1
+    ],
+    "max": [
+      2
+    ],
+    "mean": [
+      1.0565066458996053
+    ],
+    "std": [
+      0.2308979849181213
+    ]
+  },
+  {
+    "name": "CLIENTLOANAMOUNTR",
+    "dtype": "Float64",
+    "null_pct": 0.0,
+    "unique": 2339,
+    "min": [
+      0.0
+    ],
+    "max": [
+      411035000.0
+    ],
+    "mean": [
+      36518.46456347374
+    ],
+    "std": [
+      945732.0254800216
+    ]
+  },
+  {
+    "name": "CLIENTPASSIVAMOUNTR",
+    "dtype": "Float64",
+    "null_pct": 0.0,
+    "unique": 99901,
+    "min": [
+      9.52
+    ],
+    "max": [
+      3645910371.33
+    ],
+    "mean": [
+      3812927.9036471276
+    ],
+    "std": [
+      46803718.65840282
+    ]
+  },
+  {
+    "name": "DEP_MAN_ID",
+    "dtype": "Int64",
+    "null_pct": 0.0,
+    "unique": 78,
+    "min": [
+      1018
+    ],
+    "max": [
+      3162
+    ],
+    "mean": [
+      1225.5299824447934
+    ],
+    "std": [
+      304.46599360031837
+    ]
+  },
+  {
+    "name": "IDCLIENT",
+    "dtype": "String",
+    "null_pct": 0.0,
+    "unique": 112095,
+    "top_values": {
+      "IDCLIENT": [
+        "35DA5D088C69BA21862B2BD5E5BE016BCF898D74",
+        "7BB7679B2D669BE006C367F808F42446AC610ECA",
+        "239401EB6E28BCAC5B6A64431B50E66F3301A700",
+        "A480E9F15BEB66CE7BC4C8715CA51E53D1F69450",
+        "11543C807496ED208A4DBED33909442152276638"
+      ],
+      "count": [
+        775,
+        706,
+        394,
+        150,
+        143
+      ]
+    }
+  },
+  {
+    "name": "SEGMENT",
+    "dtype": "String",
+    "null_pct": 0.0,
+    "unique": 3,
+    "top_values": {
+      "SEGMENT": [
+        "Mass",
+        "VIP_\u0424\u0421",
+        "Private"
+      ],
+      "count": [
+        210713,
+        14749,
+        1821
+      ]
+    }
+  },
+  {
+    "name": "PAYROLL_PROJECT",
+    "dtype": "Int64",
+    "null_pct": 0.0,
+    "unique": 2,
+    "min": [
+      0
+    ],
+    "max": [
+      1
+    ],
+    "mean": [
+      0.40887351891694496
+    ],
+    "std": [
+      0.49162691938529535
+    ]
+  },
+  {
+    "name": "AGE",
+    "dtype": "Int64",
+    "null_pct": 0.0,
+    "unique": 104,
+    "min": [
+      3
+    ],
+    "max": [
+      910
+    ],
+    "mean": [
+      56.35166730463783
+    ],
+    "std": [
+      15.387030326879751
+    ]
+  },
+  {
+    "name": "SEX",
+    "dtype": "String",
+    "null_pct": 0.0,
+    "unique": 3,
+    "top_values": {
+      "SEX": [
+        "\u0416",
+        "\u041c",
+        "-"
+      ],
+      "count": [
+        148669,
+        76793,
+        1821
+      ]
+    }
+  },
+  {
+    "name": "IDINTERESTPERIOD",
+    "dtype": "Int64",
+    "null_pct": 0.0,
+    "unique": 3,
+    "min": [
+      0
+    ],
+    "max": [
+      90
+    ],
+    "mean": [
+      1.1314528583308034
+    ],
+    "std": [
+      5.781334869440283
+    ]
+  },
+  {
+    "name": "CONTRACTINTERESTAMOUNTR",
+    "dtype": "Float64",
+    "null_pct": 0.0,
+    "unique": 116379,
+    "min": [
+      0.0
+    ],
+    "max": [
+      6471908.7
+    ],
+    "mean": [
+      12419.191098630343
+    ],
+    "std": [
+      54222.48934082987
+    ]
+  },
+  {
+    "name": "CONTRACTINTERESTAMOUNTV",
+    "dtype": "Float64",
+    "null_pct": 0.0,
+    "unique": 112018,
+    "min": [
+      0.0
+    ],
+    "max": [
+      6471908.7
+    ],
+    "mean": [
+      11347.516942314209
+    ],
+    "std": [
+      51251.32822780485
+    ]
+  },
+  {
+    "name": "TRANCHEINTERESTAMOUNTR",
+    "dtype": "Float64",
+    "null_pct": 0.0,
+    "unique": 161281,
+    "min": [
+      0.0
+    ],
+    "max": [
+      6471908.7
+    ],
+    "mean": [
+      9471.248517575006
+    ],
+    "std": [
+      51647.874984701535
+    ]
+  },
+  {
+    "name": "TRANCHEINTERESTAMOUNTV",
+    "dtype": "Float64",
+    "null_pct": 0.0,
+    "unique": 157172,
+    "min": [
+      0.0
+    ],
+    "max": [
+      6471908.7
+    ],
+    "mean": [
+      8611.175730916962
+    ],
+    "std": [
+      48892.48587541064
+    ]
+  },
+  {
+    "name": "InterestType",
+    "dtype": "Int64",
+    "null_pct": 0.0,
+    "unique": 2,
+    "min": [
+      0
+    ],
+    "max": [
+      2
+    ],
+    "mean": [
+      0.0009239582370876836
+    ],
+    "std": [
+      0.042977562775198486
+    ]
+  },
+  {
+    "name": "ISONLINE",
+    "dtype": "Int64",
+    "null_pct": 0.0,
+    "unique": 2,
+    "min": [
+      0
+    ],
+    "max": [
+      1
+    ],
+    "mean": [
+      0.5630337508744605
+    ],
+    "std": [
+      0.4960119239738245
+    ]
+  },
+  {
+    "name": "ProductGroup",
+    "dtype": "Int64",
+    "null_pct": 0.0,
+    "unique": 9,
+    "min": [
+      0
+    ],
+    "max": [
+      9
+    ],
+    "mean": [
+      2.066978172586599
+    ],
+    "std": [
+      0.3654080922543016
+    ]
+  },
+  {
+    "name": "Marketing",
+    "dtype": "Int64",
+    "null_pct": 0.0,
+    "unique": 2,
+    "min": [
+      0
+    ],
+    "max": [
+      1
+    ],
+    "mean": [
+      0.3820171328255963
+    ],
+    "std": [
+      0.48588175697706254
+    ]
+  },
+  {
+    "name": "TermGroup",
+    "dtype": "Int64",
+    "null_pct": 0.0,
+    "unique": 9,
+    "min": [
+      0
+    ],
+    "max": [
+      36
+    ],
+    "mean": [
+      12.611805546389304
+    ],
+    "std": [
+      9.063572287039843
+    ]
+  },
+  {
+    "name": "week_date",
+    "dtype": "Datetime(time_unit='ns', time_zone=None)",
+    "null_pct": 0.0,
+    "unique": 1,
+    "min": [
+      "2021-05-05 00:00:00"
+    ],
+    "max": [
+      "2021-05-05 00:00:00"
+    ]
+  }
+]
